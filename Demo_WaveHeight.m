@@ -10,9 +10,9 @@
 % paper; the RMSE values reproduce Table 4 of the paper (station 46083, h = 6 h).
 %
 % Citation:
-% S. Memiş, 2026. Fuzzy parameterized fuzzy soft nearest neighbor
+% S. Memiş, 2027. Fuzzy parameterized fuzzy soft nearest neighbor
 % regressions for significant wave height prediction: An interpretable
-% instance-based alternative to deep learning, Ocean Engineering.
+% instance-based alternative to deep learning, Ocean Engineering 376, 129791.
 % https://doi.org/10.1016/j.oceaneng.2026.129791
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 clc; clear;

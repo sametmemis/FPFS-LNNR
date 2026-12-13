@@ -1,7 +1,7 @@
 # FPFS-LNNR
 Fuzzy Parameterized Fuzzy Soft Local-linear Nearest Neighbor Regressor (FPFS-LNNR) and its local-mean counterpart FPFS-kNNR
 
-Citation: S. Memiş, 2026. Fuzzy parameterized fuzzy soft nearest neighbor regressions for significant wave height prediction: An interpretable instance-based alternative to deep learning, Ocean Engineering.
+Citation: S. Memiş, 2027. Fuzzy parameterized fuzzy soft nearest neighbor regressions for significant wave height prediction: An interpretable instance-based alternative to deep learning, Ocean Engineering 376, 129791.
 doi: https://doi.org/10.1016/j.oceaneng.2026.129791
 
 ## Abstract
@@ -62,12 +62,15 @@ The wave height demo uses hourly standard meteorological records of the U.S. Nat
 ## BibTeX
 
 ```bibtex
-@article{Memis2026FPFSLNNR,
-  author  = {Memi{\c{s}}, Samet},
-  title   = {Fuzzy parameterized fuzzy soft nearest neighbor regressions for significant wave height prediction: An interpretable instance-based alternative to deep learning},
-  journal = {Ocean Engineering},
-  year    = {2026},
-  doi     = {10.1016/j.oceaneng.2026.129791}
+@article{memics2027fuzzy,
+  title={Fuzzy parameterized fuzzy soft nearest neighbor regressions for significant wave height prediction: An interpretable instance-based alternative to deep learning},
+  author={Memi{\c{s}}, Samet},
+  journal={Ocean Engineering},
+  volume={376},
+  pages={129791},
+  year={2027},
+  publisher={Elsevier},
+  doi={10.1016/j.oceaneng.2026.129791}
 }
 ```
 
