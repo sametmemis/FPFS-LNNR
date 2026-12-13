@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "FPFS-LNNR: Fuzzy parameterized fuzzy soft local-linear nearest neighbor regressor"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/sametmemis/FPFS-LNNR"
+authors:
+  - family-names: "Memiş"
+    given-names: "Samet"
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0000-0002-0958-5872"
+keywords:
+  - fpfs-matrices
+  - soft sets
+  - nearest neighbor regression
+  - local linear regression
+  - significant wave height
+  - wave forecasting
+preferred-citation:
+  type: article
+  title: "Fuzzy parameterized fuzzy soft nearest neighbor regressions for significant wave height prediction: An interpretable instance-based alternative to deep learning"
+  authors:
+    - family-names: "Memiş"
+      given-names: "Samet"
+      orcid: "https://orcid.org/0000-0002-0958-5872"
+  journal: "Ocean Engineering"
+  year: 2026
+  doi: "10.1016/j.oceaneng.2026.129791"
